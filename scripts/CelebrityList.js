@@ -7,14 +7,25 @@ export const Celebrities = () => {
 
     for (const star of celebrities) {
         html += `<li 
-                    data-id="${celebrity.id}" 
+                    data-id="${star.id}" 
                     data-type="celebrity"
-                    data-sport="${celebrty.sport}"
-                    id="star--${celebrity.id}">
-                    ${celebrity.name}
+                    data-name="${star.name}"
+                    data-sport="${star.sport}"
+                    id="star--${star.id}">
+                    ${star.name}
                 </li>`
     }
 
     html += "</ol>"
     return html
 }
+
+document.addEventListener(
+    "click",
+    (clickEvent) => {
+        const clickTarget = clickEvent.target
+        if (clickTarget.dataset.type === "celebrity") {
+            window.alert(`${clickTarget.dataset.name} is a ${clickTarget.dataset.sport} star.`)
+        }
+    }
+)

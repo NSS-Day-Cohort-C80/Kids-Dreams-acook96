@@ -35,10 +35,10 @@ Make sure your Developer Tools are open at all times while working on this proje
 Before you click the "Complete Assessment" button on the Learning Platform, add your answers below each question and make a commit.
 
 1. When a child is clicked on in the browser, which module contains the code that will execute on that event happening? Can you explain the algorithm of that logic?
-   > Your answer here
+   > The module containing the code that's executed is within the event listener in Kids.js. When an element is clicked, the browser runs the click event, which in this case compares the click target type with the logic inside the function, and then runs the specific instructions in the if statement.
 2. In the **Pairings** module, why must the `findCelebrityMatch()` function be invoked inside the `for..of` loop that iterates the kids array?
-   > Your answer here
+   > Because the return value of findCelebrityMatch() (the objects in the array of celebrities matched with a child's id) is what gives the Pairings() function access to the properties of the matched celebrity.
 3. In the **CelebrityList** module, can you describe how the name of the sport that the celebrity plays can be displayed in the window alert text?
-   > Your answer here
+   > When the html gets added to the DOM, it is added with the dataset containing information about the celebrity, including the sport they play. The click event accesses that dataset, and uses it in a string interpolation inside the window.alert.
 4. Can you describe, in detail, the algorithm that is in the `main` module?
-   > Your answer here
+   > The necessary functions that are responsible for rendering the html for their respective modules are imported. Then the #container id is selected and assigned to a variable. Afterwards the html is added and assigned using both direct input of html and string interpolation, and finally, the value of the mainContainer.innerHTML is set to the value of applicationHTML, which holds all of the html for the web page. This gets inserted into whatever tag has the #container id inside index.html.
